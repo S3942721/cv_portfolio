@@ -1,0 +1,278 @@
+%-------------------------
+% Resume in Latex
+% Author : Aras Gungore
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{5pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+  \textbf{\Huge Sam Griffiths} \\ \vspace{3pt}
+    \small
+    Melbourne, Victoria, Australia
+    $|$
+    \faAt \hspace{.5pt} \href{mailto:samueljfgriffiths@icloud.com}{samueljfgriffiths@icloud.com}
+    $|$
+    \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/sam-griffiths/}{LinkedIn}
+    $|$
+    \faGithub \hspace{.5pt} \href{https://github.com/S3942721}{GitHub}
+\end{center}
+
+
+
+%----------- PROFILE -----------
+
+\section{Profile}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{Robotics software engineer and RMIT double-degree student focused on interactive robotics, autonomous systems, and competition robotics. Strongest in C++, Python, ROS 2, Linux, and distributed robotics software, with supporting experience across perception, SLAM, embedded systems, CAD, and electronics integration.}}
+  \resumeSubHeadingListEnd
+
+
+
+%----------- EDUCATION -----------
+
+\section{Education}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+    \resumeEducationHeading
+      {RMIT University}{Melbourne, Australia}
+      {B.Eng. (Computer and Network) (Honours) / B.CompSci}{Expected Dec 2027}
+      {\textbf{GPA: 3.8/4.0}}{RMIT STEM College}
+
+    \resumeSubheading
+      {Ivanhoe Grammar School}{Melbourne, Australia}
+      {Victorian Certificate of Education (VCE)}{}
+        \resumeItemListStart
+            \resumeItem{Leadership: Prefect and Platoon CUO, Australian Army Cadet Unit.}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+%----------- TECHNICAL SKILLS -----------
+
+\section{Technical Skills}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{Programming:}{ C++, Python, C, Java, MATLAB, SQL, AVR and ARM Assembly} \\ \vspace{3pt}
+        \textbf{Robotics \& AI:}{ ROS 2 Humble, HRI systems, SLAM, perception, computer vision, kinematics/calibration, LLM/STT/VAD/ASR integration, OpenCV, PyTorch} \\ \vspace{3pt}
+        \textbf{Platforms \& Tools:}{ Linux/Unix, Git, Docker, networking} \\ \vspace{3pt}
+        \textbf{Mech \& Elec:}{ Fusion CAD, FDM and SLA manufacturing, Altium schematic and PCB design, embedded systems}
+    }}
+  \resumeSubHeadingListEnd
+
+
+
+%----------- EXPERIENCE -----------
+
+\section{Experience}
+  \vspace{3pt}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RMIT STEM Centre for Digital Innovation}{Melbourne, Australia}
+      {Casual Researcher, Haku / SoftBank Pepper}{Oct 2024 -- Nov 2024; Aug 2025 -- Nov 2025}
+        \resumeItemListStart
+            \resumeItem{Led development of Haku, an interactive SoftBank Pepper robot deployed at official RMIT and City North events, integrating an offline LLM, streaming STT/VAD/ASR, web control, and behavior orchestration across robot and local workstation.}
+            \resumeItem{Architected a distributed local-compute pipeline to work around aging Pepper hardware constraints and keep most conversational responses under 200 ms while coordinating speech, gestures, and tablet actions.}
+            \resumeItem{Implemented an LLM-driven behavior layer that allowed the robot to dynamically trigger curated animation sets alongside spoken responses, improving immersion for MC duties and public interaction.}
+            \resumeItem{Supported repeated public deployments and research activities, including child-focused conversations about careers and technology, engaging thousands of members of the public.}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {RMIT RedbackBots}{Melbourne, Australia}
+      {Co-Lead and Robotics Software Contributor}{Jun 2023 -- Present}
+        \resumeItemListStart
+            \resumeItem{Contributed across RoboCup campaigns in Bordeaux 2023, Eindhoven 2024, and Salvador 2025, helping deliver 5th place in RMIT's first RoboCup appearance in 26 years, 1st place in the 2025 Open Research Challenge, the Innovation Award, and two 3rd-place technical challenge finishes.}
+            \resumeItem{Led a redesign of the inter-robot event communication pipeline into a custom, dynamically populated compressed packet system that cut bandwidth usage to under 2\% of the previous design without reducing functional coverage.}
+            \resumeItem{Helped drive the codebase toward multi-architecture, multi-robot support for the Booster ROS 2 platform, now used in competition and development.}
+            \resumeItem{Contributed to soccer strategy, vision/perception, and GameSight AR work, and co-authored the 2025 RoboCup Symposium paper on augmented reality visualisation for the Standard Platform League.}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {RMIT STEM Centre for Digital Innovation}{Melbourne, Australia}
+      {Undergraduate Robotics Researcher}{Nov 2023 -- Present}
+        \resumeItemListStart
+            \resumeItem{Manage, develop, and present hands-on robotics and AI demonstrations in RMIT's VX Lab for school, industry, and public visitors, supporting STEM outreach and technical showcases.}
+            \resumeItem{Maintain and support interactive lab platforms including the NOVA simulator, the PAL Robotics TIAGo, robotics hardware, networking, and event infrastructure for live demonstrations.}
+            \resumeItem{Coordinate hardware development, event operations, and on-site troubleshooting for high-profile public-facing showcases.}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+%----------- SELECTED PROJECTS -----------
+
+\section{Selected Projects}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+        {\textbf{Bandit-Guard} $|$ \emph{Autonomous security monitoring on PAL Robotics TIAGo}}{2025}
+          \resumeItemListStart
+            \resumeItem{Built the 3D reconstruction and perception stack for a capstone autonomous monitoring system, combining real-time Gaussian Splatting, SLAM, and object/change detection on TIAGo.}
+            \resumeItem{Contributed to an end-to-end robotics pipeline spanning navigation, mapping, sensing, and visualisation.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{SwitchLINQ} $|$ \emph{Ongoing Powercor industry project}}{2026}
+          \resumeItemListStart
+            \resumeItem{Student team lead for an autonomous switchgear racking system, responsible for most of the mechanical design of the racking mechanism and coordination across the student team.}
+            \resumeItem{Working across mechanical interfaces, actuation, and system integration for a utility-focused mechatronics platform intended to automate a safety-critical manual task.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{CAPtion} $|$ \emph{Wearable speech-to-text assistive device}}{2025}
+          \resumeItemListStart
+            \resumeItem{Designed an assistive mechatronics platform spanning signal conditioning, embedded systems, PCB design, Bluetooth/mobile integration, and design-for-manufacture considerations.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+
+%----------- PUBLICATIONS & LEADERSHIP -----------
+
+\section{Publications \& Leadership}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{GameSight: Augmented Reality Visualisation for the RoboCup Soccer SPL} --- Rodriguez, A. I. S., Ellis, T., Killeen, B., Owens, M., Griffiths, S., \& Wiley, T. (2025). GameSight:Augmented Reality Visualisation for the RoboCup Soccer SPL. Lecture Notes in Computer Science (in press), pp. 1–12. \\ \vspace{3pt}
+        \textbf{Humanoid Soccer League Technical Committee} --- Help define the merged Standard Platform League / Humanoid League ruleset and competition structure for RoboCup 2026. \\ \vspace{3pt}
+        \textbf{Standard Platform League Organising Committee} --- Supported planning and coordination for RoboCup Salvador 2025 with local organisers and international teams.
+    }}
+  \resumeSubHeadingListEnd
+
+
+
+%-------------------------------------------
+\end{document}
