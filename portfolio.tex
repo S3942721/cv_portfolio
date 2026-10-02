@@ -1,0 +1,176 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=16mm,bottom=18mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{color}
+\usepackage{graphicx}
+\graphicspath{{portfolio-media/}{/home/redbackbots/projects/cv_portfolio/portfolio-media/}}
+\definecolor{navy}{rgb}{0.0902,0.1765,0.2588}
+\definecolor{teal}{rgb}{0,0.4235,0.4706}
+\definecolor{linkblue}{rgb}{0.0,0.25,0.55}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+% Compact lists using standard LaTeX; no enumitem dependency.
+\renewenvironment{itemize}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{13pt}%
+    \setlength{\labelwidth}{8pt}%
+    \setlength{\labelsep}{5pt}%
+    \setlength{\itemsep}{2pt}%
+    \setlength{\topsep}{3pt}%
+    \setlength{\parsep}{0pt}%
+  }%
+}{\end{list}}
+% CV-style headings using the article class's built-in section machinery.
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{7pt}{3pt}%
+  {\large\bfseries\color{teal}}}
+\makeatother
+% Editable flowchart stages using standard framed text boxes.
+\newcommand{\flowstage}[2]{%
+  \fbox{\parbox[c][14mm][c]{0.27\linewidth}{%
+    \centering\small\textbf{#1}\\{\footnotesize #2}}}%
+}
+% Clickable links and metadata using pdfTeX primitives, avoiding optional
+% hyperref dependencies absent from a minimal TeX installation.
+\newcommand{\href}[2]{%
+  \leavevmode\pdfstartlink attr{/Border [0 0 0]}%
+    user{/Subtype /Link /A << /S /URI /URI (\pdfescapestring{#1}) >>}%
+  #2\pdfendlink
+}
+\newcommand{\repolink}[2]{\href{#1}{{\bfseries{#2}}}}
+\pdfinfo{/Title (Sam Griffiths - Engineering Skills Showcase)
+  /Author (Sam Griffiths)}
+\begin{document}
+{\Huge\bfseries\color{navy} Sam Griffiths}\par
+{\color{teal} Engineering Skills Showcase}\par
+Melbourne, Australia | \href{mailto:samueljfgriffiths@icloud.com}{samueljfgriffiths@icloud.com}\\
+\href{https://www.linkedin.com/in/sam-griffiths/}{LinkedIn} | \repolink{https://github.com/S3942721}{GitHub}\par
+{\small Human-robot interaction, autonomy and hands-on engineering}
+
+I build and integrate robot systems, combining software depth with mechanical and electronics experience. My work spans public-facing interaction, competition autonomy, and industry mechatronics.
+
+\section*{01 / Haku -- human-robot interaction}
+{\small RMIT STEM Centre for Digital Innovation | System architecture and integration lead}\par
+\textbf{Purpose.} Give Haku responsive conversation, expressive behaviours and operator control for public events.
+
+\begin{center}
+\begin{minipage}[t]{0.36\linewidth}
+\centering
+\includegraphics[height=75mm,width=\linewidth,keepaspectratio]{haku-event.jpg}\par
+{\footnotesize Haku engaging with Formula 1 Drivers.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.60\linewidth}
+\centering
+\includegraphics[height=49mm,width=\linewidth,keepaspectratio]{haku-controller.jpg}\par
+{\footnotesize Browser control on a handheld device.}
+\end{minipage}
+\end{center}
+
+\textbf{My contribution.} Designed the distributed stack, integrating streaming speech recognition, local Ollama inference, browser control and NAOqi execution. Coordinated speech with curated animations and supported repeated live deployments.
+
+\begin{center}
+\setlength{\fboxsep}{4pt}
+\flowstage{Speech recognition}{NeMo / VAD / EOU}%
+\hspace{3pt}$\longrightarrow$\hspace{3pt}%
+\flowstage{Local conversation}{Web controller + Ollama}%
+\hspace{3pt}$\longrightarrow$\hspace{3pt}%
+\flowstage{Robot execution}{NAOqi speech + behaviours}\par
+\smallskip
+{\footnotesize Audio: RTP/UDP | STT text: WebSocket | Ollama: HTTP | Commands: TCP}
+\end{center}
+
+\textbf{Result.} Most measured responses began in \textbf{under 200 ms}, from end of utterance to the robot beginning its response with local Ollama. Off-robot compute extended Haku's capabilities; coordinated listening, speech and behaviour states supported expressive interaction.
+
+\repolink{https://github.com/S3942721/haku_control_system}{GitHub: Haku control system (S3942721/haku\_control\_system)}\par
+
+\newpage
+{\Large\bfseries\color{navy} Sam Griffiths}\par
+{\color{teal} Competition robotics and mechanical design}
+
+\section*{02 / RedbackBots -- autonomous robot soccer}
+{\small Co-Lead and Robotics Software Contributor | June 2023--Present}\par
+\begin{center}
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[height=45mm]{redbackbots-team.jpg}\par
+{\footnotesize RedbackBots travelling team in Incheon.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[height=45mm]{redbackbots-match.jpg}\par
+{\footnotesize A 5v5 robot soccer match in Incheon.}
+\end{minipage}
+\end{center}
+
+\textbf{Select contributions.} Student lead for two years. Redesigned inter-robot communication; contributed to platform support, Booster ROS 2, strategy and perception across RoboCup campaigns. \textbf{Core developer for over 4 years.}
+
+\textbf{Results.} Bandwidth fell to \textbf{under 2\% of the previous design}, preserving functional coverage. Co-authored GameSight; the team won the \textbf{2025 Open Research Challenge and Innovation Award}. At \textbf{RoboCup 2026 in Incheon}, we placed \textbf{equal fifth in the HSL Middle Size Division}.
+
+\repolink{https://github.com/rmit-computing-technologies/redbackbots-coderelease}{GitHub: RedbackBots code and reports}\\
+\repolink{https://github.com/rmit-computing-technologies/redbackbots-gamesight}{GitHub: GameSight visualiser}\par
+
+\section*{03 / SwitchLINQ -- automated switchgear racking}
+{\small Powercor industry project | Student Team Lead | 2026, ongoing}\par
+\textbf{Purpose.} Develop a mobile racking mechanism intended to reduce human exposure during a hazardous manual task.
+
+\begin{center}
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[height=51mm]{switchlinq-prototype.png}\par
+{\footnotesize Mobile prototype and racking stage.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[height=51mm]{switchlinq-interface.png}\par
+{\footnotesize Tool interface at the test fixture.}
+\end{minipage}\par
+\medskip
+\begin{minipage}[t]{0.49\linewidth}
+\vspace{0pt}\centering
+\includegraphics[height=40mm]{switchlinq-coupling.png}\par
+{\footnotesize CAD view of the compliant coupling.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}\raggedright
+\textbf{My contribution.} Lead the student team and own most mechanical design, CAD and DFM: motor interfaces, passive compliance, actuation layout and system integration.
+
+\textbf{Development.} Prototype design and laboratory integration are ongoing. The coupling's performance still requires experimental evaluation.
+\end{minipage}
+\end{center}
+
+\newpage
+{\Large\bfseries\color{navy} Sam Griffiths}\par
+{\color{teal} Perception, embedded systems and practical robotics}
+
+\section*{04 / Bandit-Guard -- indoor monitoring on TIAGo}
+{\small Capstone team project | Reconstruction and perception contributor | 2025}\par
+\textbf{My contribution.} Gaussian Splatting, 3D reconstruction, change detection and SLAM-related integration in a team pipeline using RGB-D/LIDAR sensing, navigation and external GPU compute.
+
+\begin{center}
+\begin{minipage}[t]{0.28\linewidth}
+\vspace{0pt}\centering
+\includegraphics[height=50mm]{bandit-robot.jpg}\par
+{\footnotesize TIAGo robot platform.}
+\end{minipage}\hspace{8mm}
+\begin{minipage}[t]{0.54\linewidth}
+\vspace{0pt}\centering
+\includegraphics[height=50mm]{bandit-reconstruction.jpg}\par
+{\footnotesize Gaussian Splatting reconstruction output.}
+\end{minipage}
+\end{center}
+
+\section*{05 / CAPtion -- wearable speech-to-text}
+{\small Assistive mechatronics team project | Electronics and embedded contributor | 2025}\par
+\textbf{My contribution.} Worked across signal conditioning, embedded systems, Altium PCB design, Bluetooth/mobile integration and manufacturing considerations for a wearable assistive device.
+
+\textbf{Focus.} Bringing electronics, software and accessible interaction together in a coherent product design.
+
+% \section*{Practical robotics and how I work}
+% Since November 2023, I have supported TIAGo, the NOVA simulator, networking and live robotics demonstrations in RMIT's VX Lab. I troubleshoot across system boundaries and explain technical work to school, industry and public visitors.
+
+% \textbf{Systems integration.} Connect speech, perception and robot behaviour.\\
+% \textbf{Hands-on ownership.} Follow a defined problem through design, integration and deployment.\\
+% \textbf{Teamwork.} Coordinate across disciplines and communicate clearly with operators and teammates.
+
+\end{document}
